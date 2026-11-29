@@ -13,12 +13,42 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          base: header, metadata
+          base: header, activity, community, repositories, metadata
+
+          # 📅 Calendrier d'activité (montre la régularité DevOps)
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
+
+          # 🌐 Stack technique (Docker, Terraform, Python, etc.)
           plugin_languages: yes
-          plugin_languages_ignored: markdown, html, css
-          plugin_achievements: yes
-          plugin_achievements_threshold: B
-          output_action: file
-          filename: github-metrics.svg   
+          plugin_languages_details: bytes-size, percentage
+          plugin_languages_ignored: html, css, dockerfile
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 8
+
+          # 🤖 Contributions Open Source (prouve l'engagement communautaire)
+          plugin_contributors: yes
+          plugin_contributors_base: ""
+          plugin_contributors_head: main
+          plugin_contributors_ignored: github-actions[bot], dependabot[bot]
+
+          # ⚡ Activité récente (commits, PRs, issues des dernières semaines)
+          plugin_lines: yes
+          plugin_lines_history: 1
+          plugin_lines.repositories_details: recent, commits, changed
+
+          # 🏷️ Sujets & technologies maîtrisées
+          plugin_topics: yes
+          plugin_topics_mode: icons
+          plugin_topics_sort: stars
+          plugin_topics_limit: 15
+
+          # ⭐ Projets mis en avant (idéal pour votre RAG local)
+          plugin_projects: yes
+          plugin_projects_repositories: votre-pseudo/votre-repo-rag
+          plugin_projects_descriptions: yes
+
+          # 📊 Stats globales personnalisées
+          plugin_stars: yes
+          plugin_followup: yes
+          plugin_followup_sections: repositories, user
