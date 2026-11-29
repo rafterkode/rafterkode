@@ -51,7 +51,6 @@ secure infrastructure to run both.
 
 - **Portfolio:** [rafterkode.github.io](https://rafterkode.github.io)
 - **GitHub:** [github.com/rafterkode](https://github.com/rafterkode)
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
 
 ---
 
