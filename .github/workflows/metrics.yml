@@ -14,16 +14,30 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           base: header, metadata
+
+          # 🌐 Stack technique
           plugin_languages: yes
           plugin_languages_details: bytes-size, percentage
           plugin_languages_ignored: html, css, dockerfile
           plugin_languages_sections: most-used
           plugin_languages_limit: 8
+
+          # 🏷️ Technologies (icônes)
           plugin_topics: yes
           plugin_topics_mode: icons
           plugin_topics_sort: stars
           plugin_topics_limit: 15
-          plugin_achievements: yes
-          plugin_achievements_threshold: B
+
+          # 📊 Habitudes de code (quand, quoi, combien)
+          plugin_habits: yes
+
+          # 🎟️ Suivi issues & PRs (ratio open/close)
+          plugin_followup: yes
+          plugin_followup_sections: repositories, user
+
+          # 🌇 Skyline visuelle des repos
+          plugin_skyline: yes
+
+          # ─── Output ───
           output_action: file
           filename: github-metrics.svg   
