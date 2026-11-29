@@ -22,8 +22,6 @@ secure infrastructure to run both.
 
 ## 📊 Activity
 
-![Grade](https://githubstats.tech/api/card/rafterkode)
-
 <div align="center">
   <img src="./github-metrics.svg" alt="GitHub Metrics" />
 </div>
